@@ -615,7 +615,7 @@ const THEME_TOGGLE = "document.getElementById('theme-toggle').addEventListener('
   + "document.getElementById('side-toggle').addEventListener('click',function(){"
   + "var open=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',open)});";
 const SITE_LINKS = `<a href="news.html">News</a><a href="guides.html">Guides</a><a href="${TOOLS_URL}/internet-speed-test/">Speed test</a>`
-  + `<a href="${TOOLS_URL}/">Free tools</a><a href="${GAME_URL}/">Kids game</a>`;
+  + `<a href="${TOOLS_URL}/">Free tools</a><a href="${GAME_URL}/">Kids game</a><a href="assets/games/privacy/">KILN Games</a>`;
 
 // `ads: false` leaves out the AdSense script, for pages of automated content.
 function shell({ file, title, nav, body, description = DESCRIPTION, schema, ads = true }) {
