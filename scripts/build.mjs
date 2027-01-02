@@ -615,7 +615,7 @@ const THEME_TOGGLE = "document.getElementById('theme-toggle').addEventListener('
   + "document.getElementById('side-toggle').addEventListener('click',function(){"
   + "var open=this.parentNode.classList.toggle('open');this.setAttribute('aria-expanded',open)});";
 const SITE_LINKS = `<a href="news.html">News</a><a href="guides.html">Guides</a><a href="${TOOLS_URL}/internet-speed-test/">Speed test</a>`
-  + `<a href="${TOOLS_URL}/">Free tools</a><a href="${GAME_URL}/">Kids game</a><a href="assets/games/privacy/">KILN Games</a>`;
+  + `<a href="${TOOLS_URL}/">Free tools</a><a href="${GAME_URL}/">Kids game</a><a href="assets/games/">KILN Games</a>`;
 
 // `ads: false` leaves out the AdSense script, for pages of automated content.
 function shell({ file, title, nav, body, description = DESCRIPTION, schema, ads = true }) {
@@ -776,6 +776,7 @@ ${ad('infeed')}
 // betting sites, which AdSense doesn't allow on pages with ads and which aren't for the young visitors we serve.
 const QUICK_LINKS = [
   ['Pop Pop Play: free toddler game', `${GAME_URL}/`, `${GAME_URL}/icon-192.png`], // our own game, first
+  ['KILN Games', 'assets/games/', 'assets/games/privacy/brand/kiln-icon.svg'], // all our games
   ['Facebook', 'https://www.facebook.com/'],
   ['Messenger', 'https://www.messenger.com/'],
   ['YouTube', 'https://www.youtube.com/'],
